@@ -1,6 +1,6 @@
 Welcome to the Health-Psychiatry-Harming-Tatta-Tainka-Letter-Manipulations-in-Gurmukhi-Punjabi wiki!
 
-It is the Basic Level EK Gurmukhi Alphabet, Language and Music with Cymatics and without Tatta-Tainka Manipulations Version v1.0.0, and thus it gives the Basic or Introductory Information, Knowledge and Wisdom about the Basic Level EK Gurmukhi Alphabet, Language and Music with Cymatics and without Tatta-Tainka Manipulations Version v1.0.0 as well.
+It is the Basic Level for Introduction to the EK Gurmukhi Alphabet, Language and Music with Cymatics and without Tatta-Tainka Manipulations Version v1.0.0, which we will release in due course of time, and thus it gives the Basic or Introductory Information, Knowledge and Wisdom about the Basic Level EK Gurmukhi Alphabet, Language and Music with Cymatics and without Tatta-Tainka Manipulations Version v1.0.0 as well.
 
 Our R&D Team of EK Gurmukhi Metric Systems with Cymatics humbly request Greater Contributions from Research Students, Teachers and Researchers in the following Research Project, and it is also linked to Psychology, Psychiatry, Speech, Language, Linguistics, and Multiple Streams as in Interdisciplinary and Multidisciplinary Systems and Streams, which have also been submitted to Secretary, Department of Health Research & Director General, ICMR, New Delhi and Others, while it also needs Supplementary Book for Every in the all of the said and submitted as follows:
 
