@@ -6,28 +6,29 @@ Quick YouTube Research Video Playlist Reference: [1] [EK Gurmukhi Alphabet, Elem
 
 It is also to be remarked here that the Inventors and Founders of Gurmukhi Alphabet never invented any Akhar or Letter as Tainka, but they rather invented Tatta Akhar (Letter) in 35 Akharas (Letters) of Gurmukhi Theory of Elements, Alphabet, Script, Language, Calligraphy, Music and Alchemy during its Invention, Foundation and Evolution in Sikh Guru Era of 1469-1708 AD as well.
 
-Quick YouTube Reference: [1] Patti Likhi (https://youtu.be/mzFvE2kLPMY?t=347)
+In all of it, the Tatta-Tainka Manipulation and Correction as in Holy Shri Guru Granth Sahib Ji is presented at t=347 here in the already shared and presented following YouTube Research Video as also the Special Relevancy and Reference as well:
 
-[2] Ek Gurmukhi 35 Akhri https://youtu.be/lJHvemWKmzw?t=219
+Quick YouTube Research Video Relevancy and Reference: [1] Patti Likhi (https://youtu.be/mzFvE2kLPMY?list=PLysQOzrSxdGQU_y2UYIWCEZQkpa0hgWZ-&t=347 with https://www.youtube.com/watch?v=mzFvE2kLPMY&list=PLysQOzrSxdGQU_y2UYIWCEZQkpa0hgWZ-&index=3)
+
+[2] Ek Gurmukhi 35 Akhri (https://youtu.be/lJHvemWKmzw?t=219) (Without Tatta-Tainka Manipulations)
 
 Shri Guru Nanak Dev Ji and Shri Guru Angad Dev Ji also deserve Nobel Prizes Theory of Elements, Alphabet and Language, while it is also Nobel Peace Award deserving as it one of the Most Widely World Language with 1st School of Gurmukhi opened by Shri Guru Angad Dev Ji at Khadur Sahib in the 16th Century well.
 
 The UCV Production House Canada in Collaboration with Proposed University of EK Gurmukhi with STEM Education and Cymatics has just produced the preliminary level Research Based Video at YouTube Video with thanks from R&D Team.
 
-Quick References: [1] Ek Gurmukhi 35 Akhri (https://www.youtube.com/watch?v=lJHvemWKmzw&t=332s) (Without Tatta-Tainka Manipulations)
+Quick References: [1] Ek Gurmukhi 35 Akhri (https://youtu.be/lJHvemWKmzw?t=219) (Without Tatta-Tainka Manipulations)
 
 It is also with the EK Gurmukhi Element (Tat), Letter (Akhar), Alphabet (35, the Painty Akhari), Script and Calligraphy with 100 Traditional University Streams as Phonetic, Phonemic, Allophonic, Phonic and Sonic Alphabet Streams.
 
 It also has EK Sur (Notes of Music) Akhar (Letter), Shabad (Word), Vaku (Sentence), Kav (Poetry) & Music with Traditional Language Streams (Ikshvaku) Conjectures.
 
-It also includes Prose, Poetry and Kavishari (Prose and Poetry together) with STEM Education, Music, Harmonics and Cymatics Based Two Major Triplet Streams for the said or more, and it also develops the Matra Meru by Pingala (Math) and Queen Pingala (Pingal Rupak) as well.
+It also includes Prose, Poetry and Kavishari (Prose and Poetry together) with STEM Education, Music, Harmonics and Cymatics Based Two Major Triplet Streams for the said or more, and it also develops the Matra Meru by Pingala (Math) and Queen Pingala (Pingala Rupak) as well.
 
 All of it also discusses the Gurmukhi 35 Akhara, the Letters without Tatta-Tainka Manipulations as discussed in this Research Report and the YouTube Video by UCV Production House especially in Collaboration with Proposed University of EK Gurmukhi with Cymatics.
 
 Quick Link References: [1] https://www.researchgate.net/publication/326439574_How_Aspirated_Consonant_K'_with_A'_and_A_Explains_Philselfology_Languages_Linguistics_Grammars_Quantum_and_Sacred_Systems_-_Gurmukhi_Aspirated_Sounds_and_Philselfology_One_of_the_Methods_and_Basics_of)
 
-All of it is also with the "A Little Introduction with Some Final Outputs of the EK Gurmukhi Akshara-Achhara-Akhara Metric Systems with the EK Gurmukhi Bi-Akshara Metric Systems for the Newest Universal Grammar of EK Gurmukhi Universal Music with EK Theory of Elements, EK Cymatics and STEM Education (September 2019
-DOI: 10.13140/RG.2.2.36032.07681) as well.
+All of it is also with the "A Little Introduction with Some Final Outputs of the EK Gurmukhi Akshara-Achhara-Akhara Metric Systems with the EK Gurmukhi Bi-Akshara Metric Systems for the Newest Universal Grammar of EK Gurmukhi Universal Music with EK Theory of Elements, EK Cymatics and STEM Education (September 2019, DOI: 10.13140/RG.2.2.36032.07681) as well.
 
 Quick Link References: [1] https://www.researchgate.net/publication/335929027_A_Little_Introduction_with_Some_Final_Outputs_of_the_EK_Gurmukhi_Akshara-Achhara-Akhara_Metric_Systems_with_the_EK_Gurmukhi_Bi-Akshara_Metric_Systems_for_the_Newest_Universal_Grammar_of_EK_Gurmukhi_Un
 
@@ -41,5 +42,9 @@ Initially researched by Harmandar and R&D Team of EK Gurmukhi Metric Systems wit
 Furthermore, all of it is also Part of YouTube Research for Multiple Channels, for example UCV, Proposed University of EK Gurmukhi, Life Dynamix, Bliss Planet and Others in the Co-Lab or Collaboration Systems  as well.
 
 One of the other important presentation with link: [1] https://www.researchgate.net/publication/355671111_Welcoming_Social_Network_Event_of_Proposed_Set_of_Solutions_for_Covid-19_Pandemic_5D_DNA_Essential_Oils_Immunity_Boosting_EK_Gurmukhi_Translational_Phases_and_Cymatics_for_Project_at_ResearchGate_by_P (ResearchGate, October 2021, DOI: 10.13140/RG.2.2.28300.03208/1)
+
+Once again, in all of it, the Tatta-Tainka Manipulation and Correction as in Holy Shri Guru Granth Sahib Ji is presented at t=347 here in the already shared and presented following YouTube Research Video as also the Special Relevancy and Reference as well:
+
+Quick YouTube Research Relevancy and Reference: [1] Patti Likhi (https://youtu.be/mzFvE2kLPMY?list=PLysQOzrSxdGQU_y2UYIWCEZQkpa0hgWZ-&t=347 with https://www.youtube.com/watch?v=mzFvE2kLPMY&list=PLysQOzrSxdGQU_y2UYIWCEZQkpa0hgWZ-&index=3)
 
 Thanks for your precious time!
