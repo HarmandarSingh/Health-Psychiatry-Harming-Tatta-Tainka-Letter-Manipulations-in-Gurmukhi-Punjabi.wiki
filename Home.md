@@ -1,6 +1,8 @@
 Welcome to the Health-Psychiatry-Harming-Tatta-Tainka-Letter-Manipulations-in-Gurmukhi-Punjabi wiki!
 
-It is the Basic Level for Introduction to the EK Gurmukhi Alphabet, Language and Music with Cymatics and without Tatta-Tainka Manipulations Version v1.0.0, which we will release in due course of time, and thus it gives the Basic or Introductory Information, Knowledge and Wisdom about the Basic Level EK Gurmukhi Alphabet, Language and Music with Cymatics and without Tatta-Tainka Manipulations Version v1.0.0 as well.
+It is the Foundation, Fundamental and thus also Zero or Ground Level, which lays the Simplified Foundations for the Basic Level for Introduction to the EK Gurmukhi Alphabet, Language and Music with Cymatics and without Tatta-Tainka Manipulations Version v1.0.0, which we will release in due course of time, and thus it gives the Basic or Introductory Information, Knowledge and Wisdom about the Basic Level EK Gurmukhi Alphabet, Language and Music with Cymatics and without Tatta-Tainka Manipulations Version v1.0.0 as well.
+
+In all of it, the EK is 1, the Numeral or Number One especially as used in Euler Identity, which we also simply as E=O+iA, where O is for example Light, the Ideal Part and A is for example Sound, the Real Part, and thus the ith Point brings the Pragmatic Part, which is also like the Vibration Energy also creates the Set of Solutions for Light and Sound Energy Duality at the ith Point as Vibration Energy, and it also brings the EK Hypothesis for Simplified Foundations for what is termed as Foundation, Fundamental and thus also Zero or Ground Level as well.   
 
 Our R&D Team of EK Gurmukhi Metric Systems with Cymatics humbly request Greater Contributions from Research Students, Teachers and Researchers in the following Research Project, and it is also linked to Psychology, Psychiatry, Speech, Language, Linguistics, and Multiple Streams as in Interdisciplinary and Multidisciplinary Systems and Streams, which have also been submitted to Secretary, Department of Health Research & Director General, ICMR, New Delhi and Others, while it also needs Supplementary Book for Every in the all of the said and submitted as follows:
 
@@ -10,7 +12,9 @@ Now, when we take how the Gurmukhi Theory of Elements, Alphabet, Language and Sc
 
 It is also to be remarked that it, the EK Gurmukhi also unifies Western and Modern Allopathy, Alchemy and Artisan Systems to the Complementary, Alternative and Other Hundreds of Pathy, Therapy and Medicine-Medicinal Systems as well.
 
-Furthermore, the EK Gurmukhi is also based on Wood, Metal, Coal, Charcoal and Biochar Elements, which are used by Baba Vishwakarma, Ramgarhia, Parmar and Other Artisan Communities in the world as well.
+Furthermore, the EK Gurmukhi is also based on Wood, Metal, Coal, Charcoal and Biochar Elements, which are used by Baba Vishwakarma, Ramgarhia, Parmar and Other Artisan Communities in the world as well. It also uses the Bikrami Calendar, Clock and Creations with Cymatics and further also with the STEM Education, where STEM stands for Science, Technology, Engineering and Math while it also includes the Flip Education, which is also active at the ith Point, where Spin, Flip, Flop and Radiate (Emit) Conjectures also coexist as well.
+
+Quick Research Project Reference: [1] [EK Bikrami Jagdev Parmar Ramgarhia Artisan Community and Modern Comparative Calendars and Clocks with EK Gurmukhi Metric Systems, EK Vaku (Ikshvaku) Translational Phases, Axial Age, Flip & STEM Education with Cymatics](https://www.researchgate.net/project/EK-Bikrami-Jagdev-Parmar-Ramgarhia-Artisan-Community-and-Modern-Comparative-Calendars-and-Clocks-with-EK-Gurmukhi-Metric-Systems-EK-Vaku-Ikshvaku-Translational-Phases-Axial-Age-Flip-STEM-Educatio)
 
 One can read more about it here with the Quick Reference: [1] [Set of Solutions for Health, Psychology and Psychiatry Harming Tatta-Tainka Letter Manipulations in Gurmukhi Punjabi Alphabet, Language and Music](https://github.com/users/HarmandarSingh/projects/1) (https://github.com/users/HarmandarSingh/projects/1)
 
