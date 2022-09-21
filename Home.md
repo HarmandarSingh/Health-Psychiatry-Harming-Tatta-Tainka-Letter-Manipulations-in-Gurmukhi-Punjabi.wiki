@@ -18,4 +18,8 @@ Quick Research Project Reference: [1] [EK Bikrami Jagdev Parmar Ramgarhia Artisa
 
 One can read more about it here with the Quick Reference: [1] [Set of Solutions for Health, Psychology and Psychiatry Harming Tatta-Tainka Letter Manipulations in Gurmukhi Punjabi Alphabet, Language and Music](https://github.com/users/HarmandarSingh/projects/1) (https://github.com/users/HarmandarSingh/projects/1)
 
+Next Page: [1] [Covid 19, Holocene 6th Extinction and EK Gurmukhi and Gurbari Theory of Elements with Cymatics Based Systems of Allopathy, Alchemy & Artisan Systems and Streams](https://github.com/HarmandarSingh/Health-Psychiatry-Harming-Tatta-Tainka-Letter-Manipulations-in-Gurmukhi-Punjabi/wiki/Covid-19,-Holocene-6th-Extinction-and-EK-Gurmukhi-and-Gurbari-Theory-of-Elements-with-Cymatics-Based-Systems-of-Allopathy,-Alchemy-&-Artisan-Systems-and-Streams)
+
+We are using the Longer Titles of Research Topics to include the Proper Levels of Contributions in Every Name, Term and Nomenclature used, which is also derived from EK Gurmukhi Theory of Elements, Periodicity, Matrix and Alphabet with Nema as Periodicity, which gives Names and Terms and thus EK Gurmukhi Theory of Nomenclatures with Cymatics as well.
+
 Thanks for your precious time!
