@@ -1,0 +1,32 @@
+Special Remark on Covid-19, Holocene 6th Extinction and EK Gurmukhi and Gurbari Theory of Elements with Cymatics Based Systems of Allopathy, Alchemy and Artisan: It is also to be remarked that it, the EK Gurmukhi also unifies Western and Modern Allopathy, Alchemy and Artisan Systems to the Complementary, Alternative and Other Hundreds of Pathy, Therapy and Medicine-Medicinal Systems as well.
+
+Furthermore, the EK Gurmukhi is also based on Wood, Metal, Coal, Charcoal and Biochar Elements, which are used by Baba Vishwakarma, Ramgarhia, Parmar and Other Artisan Communities in the world as well.
+
+It thus raises a very simple question especially in Traditional Theory of Elements, Alphabets, Languages, Music, Alchemy and Healthcare Systems and Streams:
+
+Does any Row of Vowels and/or Consonants linked to Coronavirus and Fire, Thermal and Radiant Energy Systems in the EK Gurmukhi Theory of Elements, Alphabet, Matrix and Language?
+
+Yes, traditionally, the Third Row of Consonants, but is also one of the Most Manipulated Row in the EK Gurmukhi or Punjabi Alphabet, while our R&D Team of EK Gurmukhi Metric Systems have doing research on it, and the Health and Wellness Problems, which it seems to cause health and wellness problems among the users. As the "T" of Indian Continental Alphabets has been manipulated to TK rather than TT (Double of T), and thus Tatta as in the Gurmukhi or Punjabi Alphabet.
+
+"It is also to be remarked here that the EK Gurmukhi Theory of Elements, Alphabet and Matrix seem to have become one of Most Manipulated Alphabet Systems in the World, which does not align to the International Phonetic Alphabet (IPA) Systems.
+
+Moreover, if or when one is not able to speak and practice this Heat, Fire and Thermal Energy Based Row of Constants, the Third Row of TA-H-TA that also decides the "Matra, the Quantity in the Mantra, the Quality", one may not digest the Heavy Foods, Ghee, Makhan, Almonds, Burfi (Dairy Products with Sweets), and all that is known as the Heavy Diet of Wrestlers, Sportsperson, Players, Farmers, and or the Labor Class in general.
+
+It appears that in recent years these diets, foods, means and or the eatables are almost lost in the Regions of Punjabi and or the Gurmukhi Speaking Regions or Areas, while most of the Incurable Diseases, which Emerges due to Lack of Thermal Energy Based Systems, and it includes the Cancer, AIDS, Sugar, Cholesterol, TB, Indigestion, Acidity, Poor Quality of Sperm and or Egg, and all that extinct the Thermal Life Energy in the Human Body. It also may lead to Degeneration of DNA-RNA and Genetic Systems that are based on the Bio Life Energy, which actually follows the EK Super Sacred Alphabets and or the Languages with the Universal Grammars as its Self-assembling and or the Programming Languages in general.
+
+This kind of Mental and General Health Problems can be present in any Given Language, especially the EK Super Sacred Languages, which leads to abnormalities in the Health Systems, and it also applies to the Music, Harmonics, Cymatics, Beats, and kind of Language Based System, while leading to Degeneration, Decay and or even the Death of the Living Systems, while it also Imbalances the Eco-systems as well. In this context, the Languages can play the Role of Mantra, which good for the Light Energy, and the Maatra or Matra, which is necessary for the Sound Energy Systems, where the Thermal Energy plays the Most Important Role.
+
+The Tatta Akhara also represents the 5th Sign of Zodiac, which is Leo Sign, the Sinh or Singh Rasi Sign, which manages the Abdomen with Solar Plexus and Diaphragm Activity while it is also linked to Khechari Mudra and Creation of Saliva in the Mouth and while it can also Deform, De-shape and Damage the Mouth with Tongue and Teeth and also the Abdomen with Digestive System if or when Wrongly Spoken as is the case in different parts of the world, and it is also Part of WIPO TK as well.
+
+All of it also proposed with Re-Examination and Re-Experimentation with Ancient, Traditional and Modern Medical, Healthcare and Wellness Systems, where Advanced Kundt Tube Experiment is also proposed, while Acoustics and Psychoacoustics with Music, Harmonics and Cymatics is also proposed for Eastern, Western and Blends of Eastern and Western Subjects, Systems and Streams with WIPO, WIPO TK, WIPO Green and WIPO IP, AI and Creative IP with Proposed WIPO Community Unit-Unitary IP and Patent Systems and Streams as well."
+
+Furthermore, the EK Gurmukhi is also based on Wood, Metal, Coal, Charcoal and Biochar Elements, which are used by Baba Vishwakarma, Ramgarhia, Parmar and Other Artisan Communities in the world as well. It also uses the Bikrami Calendar, Clock and Creations with Cymatics and further also with the STEM Education, where STEM stands for Science, Technology, Engineering and Math while it also includes the Flip Education, which is also active at the ith Point, where Spin, Flip, Flop and Radiate (Emit) Conjectures also coexist, where it also brings the EK Gurmukhi Healthcare, Wellness and Alchemy Systems and Streams in addition to the Bikrami Calendars, Clocks and Creations with Cymatics as well.
+
+Quick Research Project Reference: [1] [The Simplified Foundations for the EK Gurmukhi Traditional and Modern Allopathy, Alchemy, Ayurveda and Alternative Translational Phase Medicine R & D 5D DNA, DNACIL, Lignin, Janus, Lipophilic, Ribosome, STEM, Euler & EBM with Set of Solutions for Chimeric Covid-19 Pandemic & 6th Extinction R&D Database and Reference Library with EK Hypothesis of Philselfology](https://www.researchgate.net/project/The-Simplified-Foundations-for-the-EK-Gurmukhi-Traditional-and-Modern-Allopathy-Alchemy-Ayurveda-and-Alternative-Translational-Phase-Medicine-R-D-5D-DNA-DNACIL-Lignin-Janus-Lipophilic-Ribosom)
+
+One can read more about it here with the Quick Reference: [1] [Set of Solutions for Health, Psychology and Psychiatry Harming Tatta-Tainka Letter Manipulations in Gurmukhi Punjabi Alphabet, Language and Music](https://github.com/users/HarmandarSingh/projects/1) (https://github.com/users/HarmandarSingh/projects/1)
+
+
+Previous Page: [1] [Home](https://github.com/HarmandarSingh/Health-Psychiatry-Harming-Tatta-Tainka-Letter-Manipulations-in-Gurmukhi-Punjabi/wiki)
+
+Thanks for your precious time!
