@@ -6,7 +6,11 @@ Quick YouTube Research Video Playlist Reference: [1] [EK Gurmukhi Alphabet, Elem
 
 It is also to be remarked here that the Inventors and Founders of Gurmukhi Alphabet never invented any Akhar or Letter as Tainka, but they rather invented Tatta Akhar (Letter) in 35 Akharas (Letters) of Gurmukhi Theory of Elements, Alphabet, Script, Language, Calligraphy, Music and Alchemy during its Invention, Foundation and Evolution in Sikh Guru Era of 1469-1708 AD as well.
 
-In all of it, the Tatta-Tainka Manipulation and Correction as in Holy Shri Guru Granth Sahib Ji is presented at t=347 here in the already shared and presented following YouTube Research Video as also the Special Relevancy and Reference as well:
+In all of it, the Tatta-Tainka Manipulation and Correction as in Holy Shri Guru Granth Sahib Ji because there is no such Akhara (Letter) as Tainka, but Tatta in the World as in Holy Shri Guru Granth Sahib Ji at Ang (Page) 433 from Patti Likhi by Shri Guru Nanak Dev Ji in Raga Ramkali from Ang (Page) 432 to 434, where he also invented and founded the Song Shabad of EK Gurmukhi Alphabet with Gurmukhi Theory of Elements in his First Class in the Primary School, and it is said that he also educated it to his Teacher as well.
+
+Later, the Guru Ji also invented and founded the EK Gurmukhi Mool Mantra after Daily and Deep Meditation for more than 14 years under the Ber Tree near the Bain River at the Sultanpur Lodhi as when he is said to have enlightened, and then he also wrote the First Major Composition of Shri Japji Sahib, and later his Sikh (Disciple), Shri Guru Angad Dev Ji learned and mastered it from him (the 1st Sikh Guru) in his founded Holy City of Shri Kartarpur Sahib, while he (the 2nd Sikh Guru) also invented the Modern Gurmukhi Alphabet and Script from EK Gurmukhi Theory of Elements as in Patti Likhi by his Master and 1st Sikh Guru Ji, and then as the 2nd Sikh Guru, he also opened the First World University of Gurmukhi Theory of Elements, Alphabet, Language and Music at his founded Holy City of Khadur Sahib in 1541 AD as well.
+
+Now, all of it is presented at t=347 in the YouTube Research Video[1] as shared and presented here in the already shared and presented following YouTube Research Video as also the Special Relevancy and Reference as well:
 
 Quick YouTube Research Video Relevancy and Reference: [1] Patti Likhi (https://youtu.be/mzFvE2kLPMY?list=PLysQOzrSxdGQU_y2UYIWCEZQkpa0hgWZ-&t=347 with https://www.youtube.com/watch?v=mzFvE2kLPMY&list=PLysQOzrSxdGQU_y2UYIWCEZQkpa0hgWZ-&index=3)
 
